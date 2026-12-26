@@ -4,6 +4,24 @@
 <head>
 <meta charset="utf-8"/>
 <title>BBQ 小工具站</title>
+<script>
+  if (location.origin === 'https://gogobarbq.github.io'
+      && (location.pathname === '/self-ai-tool-static/' || location.pathname === '/self-ai-tool-static/index.html')) {
+    const measurementId = 'G-YJNFXGMR33';
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', measurementId, {
+      page_location: location.origin + '/self-ai-tool-static/',
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+    const analyticsScript = document.createElement('script');
+    analyticsScript.async = true;
+    analyticsScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+    document.head.appendChild(analyticsScript);
+  }
+</script>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap');
 

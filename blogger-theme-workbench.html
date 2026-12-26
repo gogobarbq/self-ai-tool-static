@@ -5,6 +5,24 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>Theme 工作台 v2.20｜Blogger Theme Workbench</title>
+<script>
+  if (location.origin === 'https://gogobarbq.github.io'
+      && location.pathname === '/self-ai-tool-static/blogger-theme-workbench.html') {
+    const measurementId = 'G-YJNFXGMR33';
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', measurementId, {
+      page_location: location.origin + location.pathname,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+    const analyticsScript = document.createElement('script');
+    analyticsScript.async = true;
+    analyticsScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+    document.head.appendChild(analyticsScript);
+  }
+</script>
 <style>
 :root{--bg:#f3f5f7;--panel:#fff;--panel2:#f8fafb;--text:#17202a;--muted:#687384;--line:#d9e0e7;--accent:#245c4f;--accent2:#e7f2ee;--danger:#a33a3a;--ok:#17704a;--shadow:0 12px 32px rgb(17 24 39/.08);--r:14px}
 @media(prefers-color-scheme:dark){:root{--bg:#11161b;--panel:#182027;--panel2:#202a32;--text:#edf2f7;--muted:#aab4bf;--line:#34414b;--accent:#7bc4b0;--accent2:#203b35;--danger:#ff9a9a;--ok:#83d7ae;--shadow:none}}

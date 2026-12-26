@@ -4,6 +4,24 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <title>BBQ Portal Workbench v2.5</title>
+<script>
+  if (location.origin === 'https://gogobarbq.github.io'
+      && location.pathname === '/self-ai-tool-static/blogger-portal-workbench.html') {
+    const measurementId = 'G-YJNFXGMR33';
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', measurementId, {
+      page_location: location.origin + location.pathname,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+    const analyticsScript = document.createElement('script');
+    analyticsScript.async = true;
+    analyticsScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+    document.head.appendChild(analyticsScript);
+  }
+</script>
 <style>
 :root{
   --bg:#f5f6f8;--panel:#fff;--line:#e5e7eb;--text:#20242c;--muted:#6b7280;
